@@ -1,0 +1,347 @@
+[
+  {
+    "turno": 1,
+    "titulo": "Refugiados del desierto",
+    "descripcion": "Un grupo de 20 Fremen solicita ingresar al sietch.",
+    "opciones": {
+      "A": {
+        "texto": "Aceptar a los refugiados",
+        "efectos": {
+          "recursos": {
+            "poblacion": 20,
+            "alimentos": -15,
+            "agua": -10
+          },
+          "indicadores": {
+            "estabilidad": 5
+          },
+          "relaciones": {}
+        }
+      },
+      "B": {
+        "texto": "Rechazar el ingreso",
+        "efectos": {
+          "recursos": {
+            "especia": 5
+          },
+          "indicadores": {
+            "influencia": -5,
+            "estabilidad": -10
+          },
+          "relaciones": {}
+        }
+      }
+    }
+  },
+  {
+    "turno": 2,
+    "titulo": "Oferta de la Casa Harkonnen",
+    "descripcion": "Un representante ofrece recursos a cambio de información sobre rutas utilizadas por los Fremen.",
+    "opciones": {
+      "A": {
+        "texto": "Aceptar el acuerdo",
+        "efectos": {
+          "recursos": {
+            "especia": 20
+          },
+          "indicadores": {
+            "influencia": 10,
+            "estabilidad": -15
+          },
+          "relaciones": {
+            "harkonnen": 20
+          }
+        }
+      },
+      "B": {
+        "texto": "Rechazar la oferta",
+        "efectos": {
+          "recursos": {},
+          "indicadores": {
+            "influencia": 5,
+            "estabilidad": 5
+          },
+          "relaciones": {
+            "harkonnen": -10
+          }
+        }
+      }
+    }
+  },
+  {
+    "turno": 3,
+    "titulo": "Disputa por el agua",
+    "descripcion": "Dos familias del sietch reclaman una mayor participación en las reservas de agua.",
+    "opciones": {
+      "A": {
+        "texto": "Distribuir las reservas equitativamente",
+        "efectos": {
+          "recursos": {
+            "agua": -10
+          },
+          "indicadores": {
+            "estabilidad": 15
+          },
+          "relaciones": {}
+        }
+      },
+      "B": {
+        "texto": "Priorizar a los trabajadores de extracción",
+        "efectos": {
+          "recursos": {
+            "agua": -5,
+            "especia": 10
+          },
+          "indicadores": {
+            "estabilidad": -10
+          },
+          "relaciones": {}
+        }
+      }
+    }
+  },
+  {
+    "turno": 4,
+    "titulo": "Solicitud de una comunidad aliada",
+    "descripcion": "Un sietch vecino solicita ayuda para abastecer a sus habitantes.",
+    "opciones": {
+      "A": {
+        "texto": "Enviar suministros",
+        "efectos": {
+          "recursos": {
+            "agua": -15,
+            "alimentos": -10
+          },
+          "indicadores": {
+            "influencia": 15
+          },
+          "relaciones": {
+            "fremen": 15
+          }
+        }
+      },
+      "B": {
+        "texto": "Negarse a colaborar",
+        "efectos": {
+          "recursos": {
+            "alimentos": 5
+          },
+          "indicadores": {
+            "influencia": -10
+          },
+          "relaciones": {
+            "fremen": -15
+          }
+        }
+      }
+    }
+  },
+  {
+    "turno": 5,
+    "titulo": "Patrulla imperial",
+    "descripcion": "Una patrulla imperial comienza a investigar los movimientos de la comunidad.",
+    "opciones": {
+      "A": {
+        "texto": "Ocultar las rutas y refugios",
+        "efectos": {
+          "recursos": {
+            "agua": -10
+          },
+          "indicadores": {
+            "estabilidad": 10
+          },
+          "relaciones": {
+            "imperio": -15
+          }
+        }
+      },
+      "B": {
+        "texto": "Sobornar a la patrulla",
+        "efectos": {
+          "recursos": {
+            "especia": -15
+          },
+          "indicadores": {
+            "influencia": 10
+          },
+          "relaciones": {
+            "imperio": 10
+          }
+        }
+      }
+    }
+  },
+  {
+    "turno": 6,
+    "titulo": "Disputa por el liderazgo",
+    "descripcion": "Un grupo cuestiona las decisiones del consejo y propone reemplazar a sus integrantes.",
+    "opciones": {
+      "A": {
+        "texto": "Convocar una asamblea y negociar",
+        "efectos": {
+          "recursos": {
+            "alimentos": -10
+          },
+          "indicadores": {
+            "estabilidad": 15,
+            "influencia": -5
+          },
+          "relaciones": {}
+        }
+      },
+      "B": {
+        "texto": "Imponer la autoridad del consejo",
+        "efectos": {
+          "recursos": {},
+          "indicadores": {
+            "estabilidad": -20,
+            "influencia": 10
+          },
+          "relaciones": {
+            "fremen": -10
+          }
+        }
+      }
+    }
+  },
+  {
+    "turno": 7,
+    "titulo": "Acceso a un depósito de especia",
+    "descripcion": "Se descubre un depósito que podría mejorar la situación económica del sietch, pero su explotación representa un riesgo.",
+    "opciones": {
+      "A": {
+        "texto": "Organizar la extracción",
+        "efectos": {
+          "recursos": {
+            "alimentos": -10,
+            "especia": 25
+          },
+          "indicadores": {
+            "estabilidad": -10
+          },
+          "relaciones": {}
+        }
+      },
+      "B": {
+        "texto": "Abandonar la zona",
+        "efectos": {
+          "recursos": {
+            "agua": 5
+          },
+          "indicadores": {
+            "estabilidad": 10
+          },
+          "relaciones": {}
+        }
+      }
+    }
+  },
+  {
+    "turno": 8,
+    "titulo": "Propuesta de alianza",
+    "descripcion": "Una comunidad Fremen ofrece establecer una alianza permanente.",
+    "opciones": {
+      "A": {
+        "texto": "Aceptar la alianza",
+        "efectos": {
+          "recursos": {
+            "especia": -5
+          },
+          "indicadores": {
+            "influencia": 15,
+            "estabilidad": 10
+          },
+          "relaciones": {
+            "fremen": 20
+          }
+        }
+      },
+      "B": {
+        "texto": "Mantener la independencia",
+        "efectos": {
+          "recursos": {},
+          "indicadores": {
+            "influencia": 5,
+            "estabilidad": 5
+          },
+          "relaciones": {
+            "fremen": -10
+          }
+        }
+      }
+    }
+  },
+  {
+    "turno": 9,
+    "titulo": "Intervención de la Casa Atreides",
+    "descripcion": "Un emisario Atreides ofrece apoyo a cambio de colaboración política.",
+    "opciones": {
+      "A": {
+        "texto": "Aceptar el acuerdo",
+        "efectos": {
+          "recursos": {
+            "alimentos": 15
+          },
+          "indicadores": {
+            "influencia": 20,
+            "estabilidad": 5
+          },
+          "relaciones": {
+            "atreides": 20
+          }
+        }
+      },
+      "B": {
+        "texto": "Rechazar el acuerdo",
+        "efectos": {
+          "recursos": {},
+          "indicadores": {
+            "estabilidad": 10,
+            "influencia": -5
+          },
+          "relaciones": {
+            "atreides": -10
+          }
+        }
+      }
+    }
+  },
+  {
+    "turno": 10,
+    "titulo": "El futuro del sietch",
+    "descripcion": "El consejo debe decidir cómo afrontar el futuro de la comunidad.",
+    "opciones": {
+      "A": {
+        "texto": "Fortalecer la autonomía Fremen",
+        "efectos": {
+          "recursos": {
+            "agua": -15,
+            "alimentos": -10
+          },
+          "indicadores": {
+            "influencia": 15,
+            "estabilidad": 20
+          },
+          "relaciones": {
+            "fremen": 10
+          }
+        }
+      },
+      "B": {
+        "texto": "Buscar protección de una Gran Casa",
+        "efectos": {
+          "recursos": {
+            "especia": -10
+          },
+          "indicadores": {
+            "influencia": 20,
+            "estabilidad": -10
+          },
+          "relaciones": {
+            "atreides": 10
+          }
+        }
+      }
+    }
+  }
+]
