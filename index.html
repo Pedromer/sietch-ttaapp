@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sietch — Simulación</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="encabezado">
+        <div>
+            <p class="sobre-titulo">ARRAKIS · CONSEJO FREMEN</p>
+            <h1>Gestión del Sietch</h1>
+        </div>
+
+        <div class="turno">
+            <span>Turno</span>
+            <strong><span data-value="turno">1</span> / 10</strong>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <section class="recursos" aria-label="Estado del sietch">
+            <article class="tarjeta-recurso">
+                <span>Población</span>
+                <strong data-value="poblacion">120</strong>
+            </article>
+            <article class="tarjeta-recurso">
+                <span>Agua</span>
+                <strong data-value="agua">100</strong>
+            </article>
+            <article class="tarjeta-recurso">
+                <span>Alimentos</span>
+                <strong data-value="alimentos">80</strong>
+            </article>
+            <article class="tarjeta-recurso">
+                <span>Especia</span>
+                <strong data-value="especia">30</strong>
+            </article>
+            <article class="tarjeta-recurso">
+                <span>Influencia</span>
+                <strong data-value="influencia">40</strong>
+            </article>
+            <article class="tarjeta-recurso">
+                <span>Estabilidad</span>
+                <strong data-value="estabilidad">70</strong>
+                <small data-value="condicion">Cohesionada</small>
+            </article>
+        </section>
+
+        <div class="columnas">
+            <div class="columna-principal">
+                <section class="panel acontecimiento">
+                    <p class="sobre-titulo">ACONTECIMIENTO DEL TURNO</p>
+                    <h2 data-value="titulo-acontecimiento">
+                        Refugiados del desierto
+                    </h2>
+                    <p data-value="descripcion-acontecimiento">
+                        Un grupo de 20 Fremen solicita ingresar al sietch.
+                    </p>
+
+                    <div class="opciones">
+                        <button type="button" data-option="A">
+                            <strong>A</strong>
+                            <span>Aceptar a los refugiados</span>
+                        </button>
+                        <button type="button" data-option="B">
+                            <strong>B</strong>
+                            <span>Rechazar el ingreso</span>
+                        </button>
+                    </div>
+                </section>
+
+                <section class="panel misiones">
+                    <div class="titulo-panel">
+                        <div>
+                            <p class="sobre-titulo">FASE OPCIONAL</p>
+                            <h2>Misión del turno</h2>
+                        </div>
+                        <span class="etiqueta">Una misión como máximo</span>
+                    </div>
+
+                    <label for="mision">Misión</label>
+                    <select id="mision" name="mision">
+                        <option value="">Seleccioná una misión</option>
+                        <option value="exploracion">Exploración · 5 de agua</option>
+                        <option value="abastecimiento">Abastecimiento · 5 de especia</option>
+                        <option value="negociacion">Negociación · 5 de especia</option>
+                    </select>
+
+                    <label for="estrategia">Estrategia</label>
+                    <select id="estrategia" name="estrategia">
+                        <option value="precavida">Precavida</option>
+                        <option value="equilibrada">Equilibrada</option>
+                        <option value="audaz">Audaz</option>
+                    </select>
+
+                    <label for="actor">Actor para negociar</label>
+                    <select id="actor" name="actor">
+                        <option value="">No corresponde</option>
+                        <option value="harkonnen">Casa Harkonnen</option>
+                        <option value="atreides">Casa Atreides</option>
+                        <option value="imperio">Imperio</option>
+                        <option value="fremen">Comunidades Fremen</option>
+                    </select>
+
+                    <button class="boton-principal" type="button" data-action="ejecutar-mision">
+                        Ejecutar misión
+                    </button>
+                    <p data-value="mensaje-misiones">
+                        Las misiones se conectarán en el siguiente paso.
+                    </p>
+                </section>
+
+                <div class="acciones-turno">
+                    <p data-value="mensaje-turno">
+                        Elegí una alternativa para resolver el acontecimiento.
+                    </p>
+                    <button type="button" data-action="finalizar-turno">
+                        Finalizar turno
+                    </button>
+                </div>
+            </div>
+
+            <aside class="columna-lateral">
+                <section class="panel">
+                    <p class="sobre-titulo">RELACIONES POLÍTICAS</p>
+                    <h2>Actores</h2>
+                    <ul class="lista-actores">
+                        <li><span>Casa Harkonnen</span><strong>0 · Neutral</strong></li>
+                        <li><span>Casa Atreides</span><strong>0 · Neutral</strong></li>
+                        <li><span>Imperio</span><strong>0 · Neutral</strong></li>
+                        <li><span>Comunidades Fremen</span><strong>0 · Neutral</strong></li>
+                    </ul>
+                </section>
+
+                <section class="panel">
+                    <p class="sobre-titulo">REGISTRO DE LA PARTIDA</p>
+                    <h2>Historial</h2>
+                    <ol class="historial" data-list="historial">
+                        <li>La simulación todavía no registra acciones.</li>
+                    </ol>
+                </section>
+            </aside>
+        </div>
+
+        <section class="panel informe" id="informe-final" hidden>
+            <p class="sobre-titulo">FIN DE LA SIMULACIÓN</p>
+            <h2>Informe final</h2>
+            <p data-value="resultado-final"></p>
+            <div data-section="resumen-final"></div>
+            <ol class="historial" data-list="historial-final"></ol>
+        </section>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+// Pendiente: centralizar el redondeo convencional, donde las fracciones desde 0,5 se redondean hacia arriba.
