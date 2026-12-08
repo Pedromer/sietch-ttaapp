@@ -1,0 +1,277 @@
+:root {
+    font-family: Arial, sans-serif;
+    color: #f4eddf;
+    background: #171a18;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+}
+
+button,
+select {
+    font: inherit;
+}
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 24px max(24px, calc((100% - 1180px) / 2));
+    background: #202522;
+    border-bottom: 1px solid #3b433d;
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 0;
+    font-size: 1.7rem;
+}
+
+h2 {
+    margin-bottom: 12px;
+    font-size: 1.25rem;
+}
+
+.sobre-titulo {
+    margin-bottom: 8px;
+    color: #c9a66b;
+    font-size: 0.72rem;
+    font-weight: bold;
+    letter-spacing: 0.12em;
+}
+
+.turno {
+    display: grid;
+    gap: 4px;
+    text-align: right;
+}
+
+.turno strong {
+    font-size: 1.2rem;
+}
+
+.contenedor {
+    width: min(1180px, calc(100% - 32px));
+    margin: 28px auto;
+}
+
+.recursos {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.tarjeta-recurso,
+.panel {
+    padding: 18px;
+    background: #222925;
+    border: 1px solid #3b433d;
+    border-radius: 10px;
+}
+
+.tarjeta-recurso {
+    display: grid;
+    gap: 8px;
+}
+
+.tarjeta-recurso span,
+.tarjeta-recurso small {
+    color: #c7c9c2;
+}
+
+.tarjeta-recurso strong {
+    font-size: 1.5rem;
+}
+
+.columnas {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(260px, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.columna-principal,
+.columna-lateral {
+    display: grid;
+    gap: 20px;
+}
+
+.acontecimiento {
+    border-top: 3px solid #c9a66b;
+}
+
+.opciones {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.opciones button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 64px;
+    padding: 14px;
+    color: inherit;
+    text-align: left;
+    background: #2b332e;
+    border: 1px solid #576258;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.opciones button:hover {
+    border-color: #c9a66b;
+}
+
+.opciones button strong {
+    color: #c9a66b;
+    font-size: 1.2rem;
+}
+
+.titulo-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 12px;
+}
+
+.etiqueta {
+    padding: 6px 9px;
+    color: #d7c7a8;
+    font-size: 0.75rem;
+    background: #34372d;
+    border-radius: 20px;
+}
+
+label {
+    display: block;
+    margin: 14px 0 6px;
+    color: #c7c9c2;
+    font-size: 0.9rem;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    color: inherit;
+    background: #171a18;
+    border: 1px solid #576258;
+    border-radius: 6px;
+}
+
+.boton-principal,
+.acciones-turno button {
+    padding: 11px 16px;
+    color: #171a18;
+    font-weight: bold;
+    background: #c9a66b;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.boton-principal {
+    width: 100%;
+    margin-top: 18px;
+}
+
+.acciones-turno {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background: #202522;
+    border-radius: 10px;
+}
+
+.acciones-turno p {
+    margin: 0;
+    color: #c7c9c2;
+}
+
+.lista-actores,
+.historial {
+    display: grid;
+    gap: 12px;
+    padding-left: 20px;
+}
+
+.lista-actores {
+    padding-left: 0;
+    list-style: none;
+}
+
+.lista-actores li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #3b433d;
+}
+
+.lista-actores strong {
+    color: #c9a66b;
+    font-size: 0.85rem;
+    text-align: right;
+}
+
+.historial {
+    margin-bottom: 0;
+    color: #c7c9c2;
+}
+
+.informe {
+    margin-top: 20px;
+}
+
+@media (max-width: 850px) {
+    .recursos {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .columnas {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .encabezado {
+        padding: 18px 16px;
+    }
+
+    .contenedor {
+        width: calc(100% - 24px);
+        margin: 16px auto;
+    }
+
+    .recursos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .opciones {
+        grid-template-columns: 1fr;
+    }
+
+    .acciones-turno {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
